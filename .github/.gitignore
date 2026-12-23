@@ -1,0 +1,35 @@
+# React / Node.js
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# Spring Boot / Java
+target/
+*.class
+*.jar
+*.war
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Python (if needed for scripts)
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
